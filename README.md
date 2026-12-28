@@ -16,8 +16,8 @@ local Table = {
         }
     },
     Profile = {
-        Version = "e3e94dd",
-        LastUpdated = "Wed, 23 Dec 2026 09:51:12 GMT",
+        Version = "822b574",
+        LastUpdated = "Mon, 28 Dec 2026 17:22:45 GMT",
     },
 }
 local Encoded = HttpService:JSONEncode(Table)
